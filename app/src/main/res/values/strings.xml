@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nomes e identificadores da aplicação -->
+    <string name="app_name">Xhalunga App</string>
+    <string name="app_logo">Logo do Restaurante</string>
+
+    <!-- Navegação e ações principais -->
+    <string name="login">Entrar</string>
+    <string name="register">Registar</string>
+    <string name="register_user">Registar</string>
+    <string name="view_restaurants">Ver Restaurantes</string>
+    <string name="welcome">Bem-vindo</string>
+
+    <!-- Formulários e seleções -->
+    <string name="select_date">Selecionar Data</string>
+    <string name="age">Idade: -- anos</string>
+
+    <!-- Restaurantes e avaliações -->
+    <string name="empty_restaurants">Nenhum restaurante disponível</string>
+    <string name="restaurant_image">Imagem do restaurante</string>
+    <string name="rating">Avaliação</string>
+    <string name="add_to_favorites">Adicionar aos favoritos</string>
+    <string name="remove_from_favorites">Remover dos favoritos</string>
+
+    <!-- Arrays -->
+    <string-array name="cuisine_types">
+        <item>Tradicional Moçambicana</item>
+        <item>Frango Grelhado</item>
+        <item>Marisco</item>
+        <item>Pizza</item>
+        <item>Hambúrguer</item>
+        <item>Vegetariana</item>
+    </string-array>
+
+    <string-array name="categorias_entregador">
+        <item>Selecionar Categoria</item>
+        <item>Motociclista</item>
+        <item>Automóvel</item>
+        <item>Bicicleta</item>
+    </string-array>
+
+    <string-array name="tipos_viatura">
+        <item>Selecionar Tipo de Viatura</item>
+        <item>Mota</item>
+        <item>Carro</item>
+        <item>Bicicleta</item>
+    </string-array>
+
+    <!-- Adicione aqui outras strings que possam estar faltando -->
+    <string name="email">Email</string>
+    <string name="password">Palavra-passe</string>
+    <string name="confirm_password">Confirmar Palavra-passe</string>
+    <string name="name">Nome</string>
+    <string name="phone">Telefone</string>
+    <string name="address">Endereço</string>
+    <string name="city">Cidade</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="ok">OK</string>
+    <string name="error">Erro</string>
+    <string name="success">Sucesso</string>
+    <string name="loading">A carregar...</string>
+    <string name="no_internet">Sem ligação à internet</string>
+    <string name="try_again">Tentar novamente</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Fundo circular -->
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M60,60 m-60,0 a60,60 0 1,1 120,0 a60,60 0 1,1 -120,0" />
+
+    <!-- Prato -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M30,50 L90,50 A20,10 0 0,1 90,70 L30,70 A20,10 0 0,1 30,50 Z" />
+
+    <!-- Comida no prato -->
+    <path
+        android:fillColor="@color/secondary"
+        android:pathData="M40,55 L80,55 A10,5 0 0,1 80,65 L40,65 A10,5 0 0,1 40,55 Z" />
+
+    <!-- Talher - Garfo -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M45,35 L50,35 L50,55 L48,55 L48,40 L47,40 L47,55 L45,55 Z" />
+
+    <!-- Talher - Faca -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M65,35 L70,35 L68,55 L66,55 Z" />
+
+    <!-- Destaque -->
+    <path
+        android:fillColor="@color/accent"
+        android:pathData="M75,40 A5,5 0 1,1 75,50 A5,5 0 1,1 75,40 Z" />
+
+</vector>

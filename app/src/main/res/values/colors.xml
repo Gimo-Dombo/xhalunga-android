@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cores principais - Tema laranja -->
+    <color name="primary">#FF6B35</color>
+    <color name="primary_dark">#E55A2B</color>
+    <color name="primary_light">#FF8E5D</color>
+
+    <!-- Cores secundárias -->
+    <color name="secondary">#2EC4B6</color>
+    <color name="secondary_dark">#25A899</color>
+    <color name="secondary_light">#FFB74D</color>
+
+    <!-- Cores de destaque -->
+    <color name="accent">#FF9F1C</color>
+
+    <!-- Cores de status -->
+    <color name="success">#2EC4B6</color>
+    <color name="warning">#FF9F1C</color>
+    <color name="error">#E71D36</color>
+
+    <!-- Cores neutras -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F8F9FA</color>
+    <color name="gray">#6C757D</color>
+    <color name="gray_dark">#343A40</color>
+
+    <!-- Cores de fundo -->
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Cores de texto -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_tertiary">#9E9E9E</color>
+    <color name="text_light">#FFFFFF</color>
+    <color name="text_hint">#BDBDBD</color>
+
+    <!-- Cores de estado -->
+    <color name="low_stock">#E71D36</color>
+    <color name="in_stock">#2EC4B6</color>
+
+    <!-- Cores utilitárias -->
+    <color name="transparent">#00000000</color>
+    <color name="black_50">#80000000</color>
+    <color name="white_50">#80FFFFFF</color>
+
+    <!-- Cores de borda -->
+    <color name="outline">#1E000000</color>
+
+    <!-- Cores de feedback -->
+    <color name="success_light">#81C784</color>
+    <color name="success_dark">#25A899</color>
+    <color name="error_light">#FFCDD2</color>
+    <color name="warning_light">#E8F5E8</color>
+
+    <!-- Cores básicas -->
+    <color name="green">#4CAF50</color>
+    <color name="red">#F44336</color>
+    <color name="blue">#2196F3</color>
+    <color name="orange">#FF9800</color>
+
+    <!-- Navegação -->
+    <color name="bottom_nav_color">#FF6B35</color>
+</resources>

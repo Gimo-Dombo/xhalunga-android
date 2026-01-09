@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tipos de Usuário -->
+    <string-array name="tipos_usuario">
+        <item>Cliente</item>
+        <item>Delivery</item>
+        <item>Funcionário</item>
+        <item>Gerente</item>
+        <item>Proprietário</item>
+        <item>Admin</item>
+    </string-array>
+
+    <!-- Províncias de Moçambique -->
+    <string-array name="provincias">
+        <item>Todas</item>
+        <item>Maputo Cidade</item>
+        <item>Maputo Província</item>
+        <item>Gaza</item>
+        <item>Inhambane</item>
+        <item>Sofala</item>
+        <item>Manica</item>
+        <item>Tete</item>
+        <item>Zambézia</item>
+        <item>Nampula</item>
+        <item>Cabo Delgado</item>
+        <item>Niassa</item>
+    </string-array>
+
+    <!-- Categorias de Restaurantes -->
+    <string-array name="categories">
+        <item>Todas</item>
+        <item>Moçambicana</item>
+        <item>Portuguesa</item>
+        <item>Italiana</item>
+        <item>Chinesa</item>
+        <item>Indiana</item>
+        <item>Americana</item>
+        <item>Fast Food</item>
+        <item>Café</item>
+        <item>Vegetariana</item>
+        <item>Frutos do Mar</item>
+        <item>Churrasco</item>
+        <item>Sobremesas</item>
+    </string-array>
+
+    <!-- Categorias de menu -->
+    <string-array name="menu_categories">
+        <item>Entradas</item>
+        <item>Pratos Principais</item>
+        <item>Sobremesas</item>
+        <item>Bebidas</item>
+        <item>Acompanhamentos</item>
+        <item>Saladas</item>
+        <item>Sopas</item>
+        <item>Lanches</item>
+        <item>Especiais</item>
+    </string-array>
+
+
+
+    <!-- Categorias de Carta de Condução -->
+    <string-array name="categorias_carta">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+    </string-array>
+
+    <!-- CORREÇÃO: Array renomeado para evitar duplicação -->
+    <string-array name="tipos_viatura_entrega">
+        <item>Moto</item>
+        <item>Carro</item>
+        <item>Camioneta</item>
+        <item>Camião</item>
+    </string-array>
+
+    <!-- Tipos de Entrega -->
+    <string-array name="delivery_types">
+        <item>Retirada no Local</item>
+        <item>Entrega</item>
+    </string-array>
+
+    <!-- Métodos de Pagamento -->
+    <string-array name="payment_methods">
+        <item>M-Pesa</item>
+        <item>e-Mola</item>
+        <item>Cartão MB</item>
+        <item>Dinheiro</item>
+    </string-array>
+
+    <string-array name="order_statuses">
+        <item>Todos</item>
+        <item>Pendente</item>
+        <item>Confirmado</item>
+        <item>Preparando</item>
+        <item>Pronto</item>
+        <item>Entregue</item>
+    </string-array>
+
+    <string-array name="inventory_categories">
+        <item>Todas as Categorias</item>
+        <item>Grãos e Cereais</item>
+        <item>Carnes</item>
+        <item>Laticínios</item>
+        <item>Frutas</item>
+        <item>Legumes e Verduras</item>
+        <item>Bebidas</item>
+        <item>Condimentos</item>
+        <item>Limpeza</item>
+        <item>Utensílios</item>
+        <item>Outros</item>
+    </string-array>
+
+    <!-- Unidades de medida -->
+    <string-array name="inventory_units">
+        <item>kg</item>
+        <item>g</item>
+        <item>L</item>
+        <item>ml</item>
+        <item>unidades</item>
+        <item>pacotes</item>
+        <item>caixas</item>
+        <item>latas</item>
+    </string-array>
+
+    <!-- Tipos de ajuste de estoque -->
+    <string-array name="adjustment_types">
+        <item>Adicionar</item>
+        <item>Remover</item>
+    </string-array>
+
+
+
+    <!-- Status de estoque -->
+    <string-array name="stock_status">
+        <item>Todos</item>
+        <item>Em estoque</item>
+        <item>Baixo estoque</item>
+        <item>Fora de estoque</item>
+    </string-array>
+
+    <!-- Status de disponibilidade -->
+    <string-array name="availability_status">
+        <item>Todos</item>
+        <item>Disponível</item>
+        <item>Indisponível</item>
+    </string-array>
+
+    <!-- Filtro de status de pedido -->
+    <string-array name="order_status_filter">
+        <item>Todos</item>
+        <item>Pendente</item>
+        <item>Confirmado</item>
+        <item>Preparando</item>
+        <item>Pronto</item>
+        <item>Entregue</item>
+        <item>Cancelado</item>
+    </string-array>
+
+    <!-- Opções de ordenação -->
+    <string-array name="sort_options">
+        <item>Recomendado</item>
+        <item>Preço: Menor para Maior</item>
+        <item>Preço: Maior para Menor</item>
+        <item>Nome A-Z</item>
+        <item>Mais Populares</item>
+    </string-array>
+
+    <!-- Opções de ordenação de restaurantes -->
+    <string-array name="restaurant_sort_options">
+        <item>Recomendado</item>
+        <item>Mais Próximo</item>
+        <item>Melhor Avaliado</item>
+        <item>Entrega Mais Rápida</item>
+    </string-array>
+
+
+</resources>
